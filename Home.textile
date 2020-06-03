@@ -1,7 +1,7 @@
 1. Folha de rosto com nomes completos dos integrantes.
 2. Elicitação de Requisitos
-a. Lista de requisitos funcionais e não funcionais identificados pelo grupo, no formato que acharem mais adequado.
-b. Tabela/checklist de atendimento aos requisitos (sim/não).
+    a. Lista de requisitos funcionais e não funcionais identificados pelo grupo, no formato que acharem mais adequado.
+    b. Tabela/checklist de atendimento aos requisitos (sim/não).
 3. Modelagem e Implementação
 a. Breve explicação sobre a modelagem do sistema e sua implementação.
 b. Listar as linguagens, componentes e infraestrutura utilizadas.
