@@ -13,7 +13,8 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF3 | Lista Reservas | Sistema deve exibir para o usuário as reservas feitas por colaboradores com os resultados com filtro por **período de tempo**. **Reservas antigas** devem ter **seus respectivos custos** e **futuras reservas** precisam ter uma **simulação de quanto custaria** para ser feita a reserva. Dentro da lista de reservas, juntamente com a reserva individual, deve ser apresentado o **custo total** das reservas feitas no período selecionado. Deve ser demonstrado pelo sistema o **código numérico** da reserva, **o colaborador**, **recursos reservados** e, por fim, **o período de reserva**|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF3 | Lista Reservas | Deverá ser possível consultar reservas anteriores e seus respectivos custos (cuidado com o aspecto temporal do custo). Reservas futuras apresentarão a informação de custo como sendo um orçamento (ou seja, uma previsão de custos).
+|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
