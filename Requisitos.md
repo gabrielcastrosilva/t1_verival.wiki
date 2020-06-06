@@ -13,7 +13,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|
 | --- | --- |--- |
-| RF3 | Lista Reservas | Sistema deve exibir para o usuário as reservas feitas por colaboradores com os resultados com filtro por **período de tempo**. **Reservas antigas** devem ter **seus respectivos custos** e **futuras reservas** precisam ter uma **simulação de quanto custaria** para ser feita a reserva. Dentro da lista de reservas, juntamente com a reserva individual, deve ser apresentado o **custo total** das reservas feitas no período selecionado. Em Exibição, deve ser demonstrado pelo sistema o **código numérico** da reserva, **o colaborador**, **recursos reservados** e, por fim, **o período de reserva**|
+| RF3 | Lista Reservas | Sistema deve exibir para o usuário as reservas feitas por colaboradores com os resultados com filtro por **período de tempo**. **Reservas antigas** devem ter **seus respectivos custos** e **futuras reservas** precisam ter uma **simulação de quanto custaria** para ser feita a reserva. Dentro da lista de reservas, juntamente com a reserva individual, deve ser apresentado o **custo total** das reservas feitas no período selecionado. Deve ser demonstrado pelo sistema o **código numérico** da reserva, **o colaborador**, **recursos reservados** e, por fim, **o período de reserva**|
 
 |Identificador|Nome|Descrição|
 | --- | --- |--- |
