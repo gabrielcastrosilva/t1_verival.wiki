@@ -37,7 +37,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF9 | Cálculo de custo | Sistema deve permitir que o usuário faça uma alteração o tempo que quiser nos custos destinados aos seguintes recursos: espaços físicos, mobília, equipamentos móveis|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF9 | Cálculo de custo | Sistema deve permitir que o usuário faça uma alteração nos custos destinados aos seguintes recursos: espaços físicos (preço m2), mobília(preço unitário), equipamentos móveis(preço unitário)|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
 
 
 ** ** 
