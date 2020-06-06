@@ -7,9 +7,9 @@ Requisitos funcionais:
 | RF1 | Lista Colaboradores | Sistema deve exibir para o usuário os colaboradores que estiverem cadastrados demonstrando seu **nome completo, matrícula e e-mail**|
 
 
-|RF2|Lista Recursos|Descrição|
+|Identificador|Nome|Descrição|
 | --- | --- |--- |
-| RF1 | Lista Colaboradores | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, código numérico, preço e tipo** do recurso.|
+| RF2 | Lista recursos | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, código numérico, preço e tipo** do recurso.|
 
 |Identificador|Nome|Descrição|
 | --- | --- |--- |
