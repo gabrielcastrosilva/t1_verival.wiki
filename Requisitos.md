@@ -13,8 +13,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF3 | Lista Reservas | Deverá ser possível consultar reservas anteriores e seus respectivos custos (cuidado com o aspecto temporal do custo). Reservas futuras apresentarão a informação de custo como sendo um orçamento (ou seja, uma previsão de custos).
-|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF3 | Lista Reservas | Deverá ser possível consultar reservas anteriores e seus respectivos custos (cuidado com o aspecto temporal do custo). Reservas futuras apresentarão a informação de custo como sendo um orçamento (ou seja, uma previsão de custos). |<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
