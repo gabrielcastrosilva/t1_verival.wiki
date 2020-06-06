@@ -1,12 +1,12 @@
 ** ** 
 Requisitos funcionais:
 ** **
-RF1 -Lista Colaboradores - Sistema deve exibir para o usuário os colaboradores que estiverem cadastrados demonstrando seu **nome completo, matrícula e e-mail**
+ - - 
 
-| Comando | Descrição |
+| Identificador | Nome | Descrição |
 | --- | --- |
-| git status | Lista de todos os arquivos modificados ou novos |
-| git diff | Mostra as diferenças do arquivo que não foram preparadas |
+| RF1 | Lista Colaboradores | Sistema deve exibir para o usuário os colaboradores que estiverem cadastrados demonstrando seu **nome completo, matrícula e e-mail**|
+
 
 RF2 - Lista Recursos - Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, código numérico, preço e tipo** do recurso.
 
