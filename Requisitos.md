@@ -33,11 +33,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF8 | Alteração de Reserva | Sistema deve permitir que o usuário faça a *alteração de uma reserva* que não esteja no presente, mas no **prazo futuro**. Reservas **já concluídas** não devem ter opção ou serem optáveis para edição|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
-
-|Identificador|Nome|Descrição|Status|
-| --- | --- |--- |---|
-| RF9 | Cálculo de custo | Sistema deve permitir que o usuário faça uma alteração nos custos destinados aos seguintes recursos: espaços físicos (preço m2), mobília(preço unitário), equipamentos móveis(preço unitário)|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF8 | Cálculo de custo | Sistema deve permitir que o usuário faça uma alteração nos custos destinados aos seguintes recursos: espaços físicos (preço m2), mobília(preço unitário), equipamentos móveis(preço unitário)|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
 
 
 ** ** 
@@ -54,4 +50,4 @@ Requisitos não funcionais:
 
 |Identificador|Identificado associado|Nome|Descrição|
 | --- | --- |--- |--- |
-| RNF3|RF9 | Cálculo de custos | Quando calcular o custo de reserva de espaços físicos, deve ser verificado: Custo padrão do metro quadrado e adicional por assento. (Ambos são globais e podem sofrer mudanças pelo usuário). Para **Mobília e móveis**  utilizar o custo unitário diário |
+| RNF3|RF8 | Cálculo de custos | Quando calcular o custo de reserva de espaços físicos, deve ser verificado: Custo padrão do metro quadrado e adicional por assento. (Ambos são globais e podem sofrer mudanças pelo usuário). Para **Mobília e móveis**  utilizar o custo unitário diário |
