@@ -25,7 +25,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF6| Criação Reserva | Sistema deve permitir que o usuário **crie reserva de recursos** em que haja um **colaborador**, **recursos**, **quantidades** e **período** de reserva para **cada** recurso. Sistema **obrigatoriamente** deve garantir que a **reserva** não contenha quantidades indisponíveis de recurso, não esteja alocada a outra reserva no mesmo período e nem que seja possível reservar algo para o passado.|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF6| Criação Reserva | Sistema deve permitir que o usuário **crie reserva de recursos** em que haja um **colaborador**, **recursos**, **quantidades** e **período** de reserva para **cada** recurso. Sistema **obrigatoriamente** deve garantir que a **reserva** não contenha quantidades indisponíveis de recurso, não esteja alocada a outra reserva no mesmo período e nem que seja possível reservar algo para o passado.|<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
