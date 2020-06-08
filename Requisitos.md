@@ -21,7 +21,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF5  | Lista de custo total por recurso | Sistema deve exibir para o usuário o **custo total** para **cada recurso**, ou seja, a soma do valor de todas as vezes em que o recurso foi alugado|<ul><li>[ ] To-do</li><li>[x] Doing</li><li>[ ] Done</li></ul>|
+| RF5  | Lista de custo total por recurso | Sistema deve exibir para o usuário o **custo total** para **cada recurso**, ou seja, a soma do valor de todas as vezes em que o recurso foi alugado|<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
