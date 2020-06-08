@@ -4,12 +4,12 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição| Status|
 | --- | --- |--- |---|
-| RF1 | Lista Colaboradores | Sistema deve exibir para o usuário os colaboradores que estiverem cadastrados demonstrando seu **nome completo, matrícula e e-mail**|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF1 | Lista Colaboradores | Sistema deve exibir para o usuário os colaboradores que estiverem cadastrados demonstrando seu **nome completo, matrícula e e-mail**|<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF2 | Lista recursos | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, preço e tipo do recurso.**|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF2 | Lista recursos | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, preço e tipo do recurso.**|<ul><li>[ ] To-do</li><li>[x] Doing</li><li>[ ] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
@@ -17,11 +17,11 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF4| Lista do custo total por colaborador | Sistema deve exibir para o usuário o custo total que foi gerado por cada colaborador, ou seja, a soma de todos os recursos que o colaborador "alugou" |<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF4| Lista do custo total por colaborador | Sistema deve exibir para o usuário o custo total que foi gerado por cada colaborador, ou seja, a soma de todos os recursos que o colaborador "alugou" |<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF5  | Lista de custo total por recurso | Sistema deve exibir para o usuário o **custo total** para **cada recurso**, ou seja, a soma do valor de todas as vezes em que o recurso foi alugado|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF5  | Lista de custo total por recurso | Sistema deve exibir para o usuário o **custo total** para **cada recurso**, ou seja, a soma do valor de todas as vezes em que o recurso foi alugado|<ul><li>[ ] To-do</li><li>[x] Doing</li><li>[ ] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
@@ -29,7 +29,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF7 | Exclusão Reserva | Sistema deve permitir que o usuário faça a *exclusão de reserva* que não esteja no presente, mas no **prazo futuro**. Reservas **já concluídas** não devem ter opção ou serem optáveis para exclusão|<ul><li>[x] To-do</li><li>[ ] Doing</li><li>[ ] Done</li></ul>|
+| RF7 | Exclusão Reserva | Sistema deve permitir que o usuário faça a *exclusão de reserva* que não esteja no presente, mas no **prazo futuro**. Reservas **já concluídas** não devem ter opção ou serem optáveis para exclusão|<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
