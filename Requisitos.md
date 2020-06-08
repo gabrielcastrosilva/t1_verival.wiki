@@ -9,7 +9,7 @@ Requisitos funcionais:
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
-| RF2 | Lista recursos | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, preço e tipo do recurso.**|<ul><li>[ ] To-do</li><li>[x] Doing</li><li>[ ] Done</li></ul>|
+| RF2 | Lista recursos | Sistema deve exibir para o usuário os recursos cadastrados, dada ao opção de aplicar filtros de três tipos de exibição: **equipamentos móveis, espaços físicos e itens de mobília**. Essa mesma lista deve demonstrar o **nome, quantidade, preço e tipo do recurso.**|<ul><li>[ ] To-do</li><li>[ ] Doing</li><li>[x] Done</li></ul>|
 
 |Identificador|Nome|Descrição|Status|
 | --- | --- |--- |---|
