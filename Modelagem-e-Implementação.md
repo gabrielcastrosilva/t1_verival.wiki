@@ -11,7 +11,7 @@ TL;DR: Node no back; React no front e express para a comunicação
 
 **Listar as linguagens, componentes e infraestrutura utilizadas.**
 
-Linguagens utilizadas: HTML, CSS, Node(javascript) (backend), React, Selenium, Postman. 
+Ferramentas utilizadas: Node(javascript), React, Selenium, Postman, CSS. 
 
 ***
 
