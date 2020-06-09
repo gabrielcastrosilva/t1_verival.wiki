@@ -1,1 +1,5 @@
-Aqui
+O trabalho não apenas foi feito com o intuito de de desenvolver uma aplicação para que ela funcione de qualquer jeito, e sim, feito um estudo junto com o grupo todo antes de implementar qualquer funcionalidade e desenvolver uma solução que trouxesse facilidade no manuseio do código, bem como uma legibilidade fácil para o entendimento do código.
+
+A cada componente e parte do código, nos preocupamos para que a entrada de dados fosse tratada de tal forma, que não fosse possível entrar qualquer tipo de dado "lixo" dentro do sistema. Com essa medida, a maior parte dos casos foi checada e tratada ainda durante o desenvolvimento do código.
+
+É possível perceber que o tempo reservado para o desenvolvimento de testes geralmente é bem abaixo do ideal. Não necessariamente um código pouco testado quer dizer que é um código falho, pois esse tempo no njfuidsnjhiklfvasdnbhjklvcdsabhn unyjuikflvdseabghyhiuflvgdebasghukfjveda 
