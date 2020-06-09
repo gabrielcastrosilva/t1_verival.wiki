@@ -19,3 +19,11 @@ Um _walkthrough_ também foi realizado com a filmagem do projeto para ser entreg
 O Teste de Sistema foi realizado durante o dia inteiro da entrega pelos alunos do grupo, onde procuramos verificar se estava de acordo com as especificações e se comportava os requisitos de qualidade. 
 
 
+Tabela testes:
+(Explicações e mais conteúdo no vídeo de apresentação)
+![](https://cdn.discordapp.com/attachments/574143511683923969/720032803487744140/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/574143511683923969/720032874061103214/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/574143511683923969/720033186368848002/unknown.png)
+
