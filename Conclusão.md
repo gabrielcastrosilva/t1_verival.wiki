@@ -2,4 +2,6 @@ O trabalho não apenas foi feito com o intuito de de desenvolver uma aplicação
 
 A cada componente e parte do código, nos preocupamos para que a entrada de dados fosse tratada de tal forma, que não fosse possível entrar qualquer tipo de dado "lixo" dentro do sistema. Com essa medida, a maior parte dos casos foi checada e tratada ainda durante o desenvolvimento do código.
 
-É possível perceber que o tempo reservado para o desenvolvimento de testes geralmente é bem abaixo do ideal. Não necessariamente um código pouco testado quer dizer que é um código falho, pois esse tempo no njfuidsnjhiklfvasdnbhjklvcdsabhn unyjuikflvdseabghyhiuflvgdebasghukfjveda 
+É possível perceber que o tempo reservado para o desenvolvimento de testes geralmente é bem abaixo do ideal. Não necessariamente um código pouco testado quer dizer que é um código falho, dado que o tempo utilizado para realizar o trabalho, já que foi dedicado um tempo para garantir os possíveis casos de falha e complicações. 
+
+De modo geral, todos os integrantes realizaram um trabalho satisfatório. Cada um focou em uma especialidade diferente e sempre que necessário, foi efetuado um _pair programming_ na hora de criar a lógica dos métodos, de ajustar o estilo do site no CSS. Como geral, o grupo concorda que aprendeu bastante no desenvolvimento desse trabalho, sendo o conhecimento sobre Verificação e Validação muito bem vindo na formação do Engenheiro de Software.
