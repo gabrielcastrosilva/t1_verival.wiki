@@ -2,7 +2,7 @@ Integrantes: Carlos Castro, Gabriel Castro, Frederico Thofehrn, Lucas Schell e M
 2. Requisitos: "Aqui":https://github.com/frankemax/t1_verival/wiki/Requisitos
 3. Modelagem e Implementação: "Aqui":https://github.com/frankemax/t1_verival/wiki/Modelagem-e-Implementa%C3%A7%C3%A3o
 4. Verificação e Validação: "Aqui":https://github.com/frankemax/t1_verival/wiki/Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o
-5. Link para acesso ao vídeo gravado pelo grupo: "Aqui":https://youtu.be/a2XEad2jZZ4
+5. Link para acesso ao vídeo gravado pelo grupo: "Aqui":https://youtu.be/xI2L7Nm4ENo
 7. Conclusão "Aqui":https://github.com/frankemax/t1_verival/wiki/Conclus%C3%A3o
 
 
