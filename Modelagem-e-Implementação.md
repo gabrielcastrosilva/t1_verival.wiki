@@ -20,7 +20,9 @@ Linguagens utilizadas: HTML, CSS, Node(javascript) (backend), React, Selenium, P
 Para utilizar a aplicação, é necessário que o usuário tenha o Node Package Manager, conhecido como NPM, instalado em sua máquina, para utilizar o NPM INSTALL no projeto e depois o NPM RUN DEV para executar a aplicação. Será aberto um site em localhost para ser testado pelo usuário e a partir disso o mesmo poderá utilizar do projeto em seus testes. Para verificar os testes executados no Selenium, deve ser instalado a extensão no Chrome Selenium IDE.  
 
 >> git clone
+
 >> npm install
+
 >> npm run dev
 
 ***
