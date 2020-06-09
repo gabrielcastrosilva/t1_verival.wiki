@@ -2,7 +2,7 @@
 
 _i. No Nível de Integração_
 
-No nível de integração, nós utilizamos o Teste de Integração pelo Postman, executando a verificação e validação de dados do Backend antes de retornálos para o o Frontend. 
+No nível de integração, nós utilizamos o Teste de Integração pelo Postman, executando a verificação e validação de dados do Backend antes de retorná-los para o o Frontend. 
 
 Foi executado o Teste de Caixa Preta pelo grupo na execução com o Selenium, a ferramenta de testes,  utilizando os valores limites para verificar se a validação estava ocorrendo de maneira correta ao utilizar o site. 
 
